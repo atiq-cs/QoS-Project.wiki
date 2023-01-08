@@ -1,3 +1,57 @@
+`Controllers\WLServiceController.cs` has two revisions.
+
+First version,
+```csharp
+public class WLServiceController : Controller
+{
+    // GET: WLService
+    /*public ActionResult Index()
+    {
+        return View();
+    }*/
+    public ActionResult Index(string video_id)
+    {
+        if (String.IsNullOrEmpty(video_id))
+            video_id = "M7lc1UVf-VE";
+        ViewBag.vid = video_id;
+        return View();
+    }
+}
+```
+
+second,
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.Mvc;
+
+namespace SAOSMain_2015_11.Controllers
+{
+    public class WLServiceController : Controller
+    {
+        // GET: WLService
+        public ActionResult Index()
+        {
+            return View();
+        }
+
+        public ActionResult Html5()
+        {
+            return View();
+        }
+
+        public ActionResult Flash()
+        {
+            return View();
+        }
+    }
+}
+```
+
+
 An intermediate change between 2a10ccf27 and latest for `Scripts\yt_qos\main.js`,
 
 ```js
